@@ -231,3 +231,73 @@ figcaption b { color: var(--encre); font-weight: 600; display: block; }
   #site-header, #site-footer, .actions, .filtres { display: none; }
   body { background: #fff; }
 }
+
+/* ---------- Deux côtés : photographie et marketing ---------- */
+:root { --photo: #9c4f1c; --photo-clair: #f5ebe2; --marketing: #1d4a43; --marketing-clair: #e6eeec; }
+body.cote-photo { --accent: var(--photo); --accent-clair: var(--photo-clair); }
+body.cote-marketing { --accent: var(--marketing); --accent-clair: var(--marketing-clair); }
+body.cote-cv { --accent: #23324f; --accent-clair: #e8ebf2; }
+h1 { color: var(--accent); }
+.cote-photo h2, .cote-marketing h2, .cote-cv h2 { color: var(--accent); }
+.titre-photo { color: var(--photo); }
+.section-grille > header h2 { color: var(--accent); }
+
+.bandeau { background: var(--accent); color: var(--blanc); }
+.bandeau .page-titre { border-bottom: 0; }
+.bandeau h1 { color: var(--blanc); }
+.bandeau .page-titre p { color: rgba(255,255,255,.88); }
+.bandeau-lien a { color: var(--blanc); font: 600 16px var(--titre); }
+.bandeau .btn { border-color: var(--blanc); color: var(--blanc); }
+.bandeau .btn.plein { background: var(--blanc); color: var(--accent); }
+
+.menu a.lien-photo, .menu a.lien-marketing { padding-left: 16px; position: relative; }
+.menu a.lien-photo::before, .menu a.lien-marketing::before { content: ""; position: absolute; left: 0; top: 50%; width: 9px; height: 9px; margin-top: -6px; }
+.menu a.lien-photo::before { background: var(--photo); }
+.menu a.lien-marketing::before { background: var(--marketing); }
+
+.deux-cotes { padding: 0 0 96px; }
+.deux-cotes .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.cote { display: flex; flex-direction: column; gap: 18px; padding: 44px 40px 40px; color: var(--blanc); text-decoration: none; min-height: 340px; }
+.cote-photo-carte { background: var(--photo); }
+.cote-marketing-carte { background: var(--marketing); }
+.cote h2 { color: var(--blanc); font-size: clamp(34px, 4vw, 52px); }
+.cote p { font-size: 19px; color: rgba(255,255,255,.9); max-width: 46ch; }
+.cote-quand { font: 600 16px var(--titre); color: rgba(255,255,255,.8); }
+.cote-lien { margin-top: auto; font: 700 17px var(--titre); text-decoration: underline; text-underline-offset: 4px; }
+.cote:hover .cote-lien { text-decoration-thickness: 2px; }
+.titre-ligne { display: flex; justify-content: space-between; align-items: end; gap: 24px; flex-wrap: wrap; margin-bottom: 36px; }
+
+/* ---------- CV ---------- */
+.cv { background: var(--blanc); border: 1px solid var(--filet); padding: 56px 60px; max-width: 1000px; margin: 0 auto; }
+.cv-tete { display: flex; justify-content: space-between; gap: 32px; padding-bottom: 28px; border-bottom: 3px solid var(--accent); }
+.cv-tete h2 { font-size: 40px; color: var(--accent); }
+.cv-titre { font: 600 19px var(--titre); margin-top: 10px; }
+.cv-contact { font: 15px/1.7 var(--titre); color: var(--gris); text-align: right; margin: 0; }
+.cv-profil { margin: 26px 0 10px; font-size: 18px; }
+.cv-corps { display: grid; grid-template-columns: 1.6fr 1fr; gap: 48px; }
+.cv h3 { font-size: 21px; color: var(--accent); margin: 34px 0 16px; padding-bottom: 8px; border-bottom: 1px solid var(--filet); }
+.cv h4 { font: 700 17px var(--titre); }
+.cv-ligne { display: grid; grid-template-columns: 120px 1fr; gap: 18px; margin-bottom: 20px; }
+.cv-date { font: 600 14px var(--titre); color: var(--accent); padding-top: 2px; }
+.cv-lieu { font: 15px var(--titre); color: var(--gris); margin: 4px 0 6px; }
+.cv ul { margin: 0; padding-left: 18px; font-size: 16px; }
+.cv li { margin-bottom: 4px; }
+.cv-niv { display: grid; grid-template-columns: auto 1fr; gap: 6px 16px; margin: 0; font-size: 16px; }
+.cv-niv dt { font: 600 16px var(--titre); }
+.cv-niv dd { margin: 0; color: var(--gris); }
+
+@media (max-width: 820px) {
+  .deux-cotes .wrap, .cv-corps { grid-template-columns: 1fr; }
+  .cv { padding: 32px 22px; }
+  .cv-tete { flex-direction: column; }
+  .cv-contact { text-align: left; }
+  .cv-ligne { grid-template-columns: 1fr; gap: 4px; }
+}
+@media print {
+  .cote-cv #site-header, .cote-cv #site-footer, .cote-cv .bandeau { display: none !important; }
+  .cote-cv .section { padding: 0; border: 0; }
+  .cv { border: 0; padding: 0; max-width: none; }
+  .cv-ligne { break-inside: avoid; }
+  @page { margin: 14mm; }
+}
+.hero h1 + .intro { margin-top: 30px; }
