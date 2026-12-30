@@ -24,13 +24,21 @@ images/evenements/
 Conseil : photos horizontales, environ 1600 pixels de large, compressées
 (par exemple avec squoosh.app) pour que le site reste rapide.
 
-2. AJOUTER LE CV
-Placez votre CV ici : documents/CV_Kocou_Jacques_AMOUSSOU.pdf
+2. MODIFIER LE CV
+Le CV en ligne (page cv.html) se remplit à partir d'un seul fichier : js/cv-data.js.
+Ouvrez-le avec un éditeur de texte (ou directement sur GitHub, bouton crayon),
+changez le texte entre guillemets, enregistrez. Le bouton « Télécharger en PDF »
+de la page CV produit le PDF à jour (choisir « Enregistrer au format PDF »).
+
+ORGANISATION DU SITE
+Côté Photographie (couleur cuivre) : photographie.html, le métier.
+Côté Marketing et branding (couleur verte) : marketing.html, la voie après le master.
+CV (couleur bleu nuit) : cv.html.
 
 3. METTRE EN LIGNE SUR INFINITYFREE
 Dans le gestionnaire de fichiers (ou par FTP avec FileZilla), ouvrez le dossier htdocs,
 supprimez le fichier par défaut, puis envoyez TOUT le contenu de ce dossier
-(index.html, les autres pages .html, css, js, fonts, images, documents).
+(index.html, les autres pages .html, css, js, fonts, images).
 
 4. LIENS À VÉRIFIER
 Lien LinkedIn : remplacez dans contact.html l'adresse de recherche par l'adresse exacte de votre profil.
