@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Kocou Jacques AMOUSSOU</title>
+<meta name="description" content="Contacter Kocou Jacques AMOUSSOU et Mervise Photographie.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header id="site-header"></header>
+<main>
+<div class="wrap page-titre"><h1>Contact</h1><p>Stage, emploi, prestation photo ou partenariat : écrivez-moi, je réponds rapidement.</p></div>
+
+<section class="section"><div class="wrap section-grille">
+  <header><h2>Mes coordonnées</h2><p>Basé au Maroc.</p></header>
+  <div class="contacts">
+    <div class="contact-item"><span>Téléphone et WhatsApp (Maroc)</span><a href="https://wa.me/212600369992">+212 600 36 99 92</a></div>
+    <div class="contact-item"><span>Téléphone et WhatsApp (Bénin)</span><a href="https://wa.me/2290197994734">+229 01 97 99 47 34</a></div>
+    <div class="contact-item"><span>E-mail</span><a href="mailto:Jacquesamoussou8@gmail.com">Jacquesamoussou8@gmail.com</a></div>
+    <div class="contact-item"><span>Instagram</span><a href="https://www.instagram.com/mervise.pic/">Mervise.Pic</a></div>
+    <div class="contact-item"><span>LinkedIn</span><a href="https://www.linkedin.com/search/results/all/?keywords=Kocou%20Jacques%20AMOUSSOU">Kocou Jacques AMOUSSOU</a></div>
+    <div class="contact-item"><span>CV</span><a href="documents/CV_Kocou_Jacques_AMOUSSOU.pdf" download>Télécharger (PDF)</a></div>
+  </div>
+</div></section>
+
+<section class="section"><div class="wrap section-grille">
+  <header><h2>Écrivez-moi</h2><p>Le message s’ouvre dans WhatsApp, prêt à être envoyé.</p></header>
+  <form class="formulaire" id="form-contact">
+    <label>Votre nom<input name="nom" required autocomplete="name"></label>
+    <label>Votre demande
+      <select name="objet">
+        <option>Prestation photo</option><option>Stage</option><option>Emploi</option><option>Partenariat</option><option>Autre</option>
+      </select>
+    </label>
+    <label>Date de l’événement (facultatif)<input name="date" type="date"></label>
+    <label>Votre message<textarea name="message" rows="6" required></textarea></label>
+    <div class="actions" style="margin-top:4px">
+      <button class="btn plein" type="submit">Envoyer sur WhatsApp</button>
+      <button class="btn" type="button" id="par-mail">Envoyer par e-mail</button>
+    </div>
+  </form>
+</div></section>
+
+</main>
+<footer id="site-footer"></footer>
+<script src="js/layout.js"></script>
+<script src="js/contact.js"></script>
+</body>
+</html>
